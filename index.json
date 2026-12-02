@@ -3,12 +3,21 @@
   "plugins": [
     {
       "id": "fuckgram.snowfall",
-      "version": "1.1",
+      "version": "1.2",
       "file": "dist/fuckgram.snowfall.flua",
-      "size": 45845,
-      "sha256": "d5ed3d567cc206b66162f117a9b1c33383c501d361e22a584a605185a1b1394d",
-      "sources": "7810f42ab451310c488cd0b24847cce90b84d13f23ff0fa4d5c0887be878c4cc",
-      "date": 1795600444
+      "size": 46559,
+      "sha256": "aed4a3d28beb6279f88c3a1d27db6a23ababab6b485b31bccdb19beecd9bee75",
+      "sources": "60c5f12294234119c7a3864028ba92065b8320f723af15a7581b7e1b27952d3d",
+      "date": 1796221848
+    },
+    {
+      "id": "fuckgram.material_player",
+      "version": "1.3",
+      "file": "dist/fuckgram.material_player.flua",
+      "size": 21147,
+      "sha256": "378660a8301c3529c588bc56d698a8861524bbb01107e33c1c467551309fc047",
+      "sources": "3f5b97c162b6063768e17dbac61c8e290a7f5a0377f14af4233eb1a54a8e1bee",
+      "date": 1796221847
     },
     {
       "id": "fuckgram.showcase",
@@ -99,15 +108,6 @@
       "sha256": "6494b87c064838e06beabf3fd4ec5f0c4e59932e9670f936e113ea68c7a94059",
       "sources": "542b513052403faf5060a730473d9cee312e448222c8153e8463f5d3994d4d87",
       "date": 1795599261
-    },
-    {
-      "id": "fuckgram.material_player",
-      "version": "1.2",
-      "file": "dist/fuckgram.material_player.flua",
-      "size": 20888,
-      "sha256": "2b0da8f2ec4921ae83966e2e5ebd9e0227f705958fba73b01ee5305283df474d",
-      "sources": "a73ebfb0fb6065122db002baf4b2033e0fe39820c73b1c3b110a55008becd281",
-      "date": 1795597539
     },
     {
       "id": "fuckgram.pixel_cat",
