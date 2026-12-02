@@ -5,6 +5,29 @@ The client uses this repository as a verified source for its plugin catalog
 (Settings → Plugins → Plugin catalog), and the channel
 [@fuckgramplugins](https://t.me/fuckgramplugins) has one post per plugin.
 
+## The plugins
+
+| Plugin | What it does |
+|---|---|
+| Material Player | the music player as a Material 3 card over the window, with the track cover |
+| Pixel Cat | a pixel cat of 8 breeds walks around the window; pet it, carry it with the mouse |
+| Snowfall | snow over the window that piles up at the bottom; the mouse knocks it off |
+| Reminders | `/remind 18:30 call mom`, with snooze buttons |
+| Pomodoro | a round focus timer over the window |
+| Text Tools | `/up`, `/mock`, `/flip`, `/spoiler` and neat typography |
+| Dice | `/roll 2d6+3`, `/coin`, `/pick`, `/8ball` |
+| Link Cleaner | strips trackers (`utm_*`, `fbclid`, `si`…) from links you send |
+| Calculator | `2+2*2=` is sent as `2+2*2 = 6` |
+| Exchange Rates | `/cur 100 usd rub` sends the amount at today's rate |
+| Keyboard Layout | fixes text typed in the wrong keyboard layout |
+| Auto-Reply | answers private chats while you are away |
+| API Showcase | every kind of page, menu and drawing a plugin can make |
+
+Material Player 1.3 and Snowfall 1.2 need fuckgram 7.4.7 or newer (the
+track cover and the mouse). The client updates itself, so just let it.
+
+## How it's organized
+
 What's where:
 
 - `plugins/<name>/` has the sources: `manifest.json`, `init.lua`,
@@ -50,6 +73,25 @@ its post has to be deleted by hand. The workflow log says which one.
 Официальные плагины [fuckgram](https://github.com/fucksynth/fuckgram).
 Клиент берёт отсюда проверенный каталог плагинов, а в канале
 [@fuckgramplugins](https://t.me/fuckgramplugins) у каждого плагина свой пост.
+
+| Плагин | Что делает |
+|---|---|
+| Плеер Material | музыкальный плеер карточкой Material 3 поверх окна, с обложкой трека |
+| Пиксельный котик | по окну гуляет пиксельный котик 8 пород, его можно погладить и перенести мышью |
+| Снегопад | снег поверх окна копится сугробом внизу, мышью его можно сбить |
+| Напоминания | `/напомни 18:30 позвонить маме`, с кнопками «отложить» |
+| Помодоро | круглый таймер фокуса поверх окна |
+| Работа с текстом | `/up`, `/mock`, `/flip`, `/spoiler` и аккуратная типографика |
+| Кубики | `/кубик 2d6+3`, `/монетка`, `/выбери`, `/шар` |
+| Чистые ссылки | убирает метки (`utm_*`, `fbclid`, `si`…) из отправляемых ссылок |
+| Калькулятор | `2+2*2=` уходит как `2+2*2 = 6` |
+| Курсы валют | `/cur 100 usd rub` отправляет сумму по сегодняшнему курсу |
+| Раскладка | исправляет текст, набранный не в той раскладке |
+| Автоответчик | отвечает в личных чатах, пока вас нет |
+| Витрина API | все виды страниц, меню и отрисовки, доступные плагину |
+
+Плееру Material 1.3 и Снегопаду 1.2 нужен fuckgram 7.4.7 или новее
+(обложка трека и мышь). Клиент обновляется сам, так что ничего делать не нужно.
 
 Исходники лежат в `plugins/`, собранные пакеты в `dist/`. Список пакетов с
 размерами и SHA-256 — в `index.json`, а `index.signed.json` — тот же список
