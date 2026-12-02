@@ -1,13 +1,13 @@
 {
     "id": "fuckgram.snowfall",
     "name": "Snowfall",
-    "version": "1.1",
+    "version": "1.2",
     "author": "fuckgram",
-    "description": "Gentle snow over the window: flakes drift down with a light wind and never get in the way of clicks. By default it snows only from December to February; amount, speed, flake size and wind are in the plugin settings.",
+    "description": "Gentle snow over the window: flakes drift down with a light wind and never get in the way of clicks. They pile up in a drift at the bottom, and the mouse knocks it off. By default it snows only from December to February; amount, speed, flake size and wind are in the plugin settings.",
     "localized": {
         "ru": {
             "name": "Снегопад",
-            "description": "Тихий снег поверх окна: снежинки падают с лёгким ветром и не мешают щёлкать. По умолчанию снег идёт только с декабря по февраль; количество, скорость, размер снежинок и ветер — в настройках плагина."
+            "description": "Тихий снег поверх окна: снежинки падают с лёгким ветром и не мешают щёлкать. Внизу копится сугроб, мышью его можно сбить. По умолчанию снег идёт только с декабря по февраль; количество, скорость, размер снежинок и ветер — в настройках плагина."
         }
     },
     "api": {

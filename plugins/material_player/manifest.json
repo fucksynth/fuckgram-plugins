@@ -1,13 +1,13 @@
 {
     "id": "fuckgram.material_player",
     "name": "Material Player",
-    "version": "1.2",
+    "version": "1.3",
     "author": "fuckgram",
-    "description": "A Material 3 player over the window: colors to match the track, a wavy progress bar, a pause button that changes its shape, seeking by a click on the bar. Drag it anywhere with the mouse; the corner, the size, the opacity and the colors are in the plugin settings.",
+    "description": "A Material 3 player over the window: the cover of the track, colors to match it, a wavy progress bar, a pause button that changes its shape, seeking by a click on the bar. Drag it anywhere with the mouse; the corner, the size, the opacity and the colors are in the plugin settings.",
     "localized": {
         "ru": {
             "name": "Плеер Material",
-            "description": "Плеер в стиле Material 3 поверх окна: цвета под трек, волнистый прогресс, кнопка паузы меняет форму, перемотка по клику на полосе. Перетаскивается мышкой куда удобно; угол, размер, прозрачность и цвета — в настройках плагина."
+            "description": "Плеер в стиле Material 3 поверх окна: обложка трека, цвета под него, волнистый прогресс, кнопка паузы меняет форму, перемотка по клику на полосе. Перетаскивается мышкой куда удобно; угол, размер, прозрачность и цвета — в настройках плагина."
         }
     },
     "api": {

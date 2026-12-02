@@ -25,5 +25,7 @@
     "settings.drift": "Snow piles up",
     "settings.drift.about": "Flakes gather in a drift along the bottom of the window. It falls off when the window is resized.",
     "settings.drift_height": "Drift height, px",
-    "settings.drift_clear": "Shake the drift off"
+    "settings.drift_clear": "Shake the drift off",
+    "settings.mouse": "The mouse knocks snow off",
+    "settings.mouse.about": "Move the cursor through the drift to scatter it; flakes swerve around the mouse."
 }

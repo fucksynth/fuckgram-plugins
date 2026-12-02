@@ -32,5 +32,7 @@
     "settings.draggable.about": "Drag the card anywhere in the window so it does not cover what you need. It remembers the place.",
     "settings.reset_place": "Put it back in the corner",
     "toast.reset_place": "The player is back in its corner",
-    "settings.opacity": "Opacity, %"
+    "settings.opacity": "Opacity, %",
+    "settings.cover": "Track cover",
+    "settings.cover.about": "Shows the cover of the track when it has one, otherwise a note."
 }

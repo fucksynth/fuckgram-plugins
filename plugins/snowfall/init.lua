@@ -228,6 +228,66 @@ local function step_crumbs(dt, h)
 	crumbs = alive
 end
 
+-- The mouse: knocks the drift off and pushes flakes aside.
+local BRUSH = 22 -- px around the cursor
+local mouse_x, mouse_y
+
+local function brush(dt, h)
+	if not setting("mouse", true) then
+		mouse_x, mouse_y = nil, nil
+		return
+	end
+	local x, y = tg.ui.cursor()
+	if not x then
+		mouse_x, mouse_y = nil, nil
+		return
+	end
+	local vx, vy = 0, 0
+	if mouse_x and dt > 0 then
+		vx = clamp((x - mouse_x) / dt, -900, 900)
+		vy = clamp((y - mouse_y) / dt, -900, 900)
+	end
+	local moved = math.abs(vx) + math.abs(vy) > 40
+	mouse_x, mouse_y = x, y
+	if not moved then
+		return -- a resting cursor does not dig
+	end
+	for _, f in ipairs(flakes) do
+		local dx, dy = f.x - x, f.y - y
+		local d2 = dx * dx + dy * dy
+		if d2 < BRUSH * BRUSH * 2 then
+			local d = math.sqrt(d2) + 1
+			local push = (BRUSH * 1.4 - d) * 0.5
+			if push > 0 then
+				f.x = f.x + dx / d * push + vx * dt * 0.3
+				f.y = f.y + dy / d * push * 0.5
+			end
+		end
+	end
+	if drift_cols == 0 then
+		return
+	end
+	local from = math.max(1, math.floor((x - BRUSH) / CELL) + 1)
+	local to = math.min(drift_cols, math.floor((x + BRUSH) / CELL) + 1)
+	for i = from, to do
+		local height = drift[i]
+		local top = h - height
+		if height > 0.5 and y >= top - BRUSH * 0.5 then
+			local cut = math.min(height, math.max(1, height - (h - y) + BRUSH * 0.3))
+			drift[i] = height - cut
+			if #crumbs < MAX_CRUMBS * 2 and math.random() < 0.6 then
+				crumbs[#crumbs + 1] = {
+					x = (i - 0.5) * CELL,
+					y = top,
+					vx = vx * 0.35 + (math.random() - 0.5) * 60,
+					vy = -60 - math.random() * 80 + math.min(0, vy * 0.2),
+					r = 1.2 + math.random() * 1.8,
+				}
+			end
+		end
+	end
+end
+
 local function step(dt, w, h)
 	clock = clock + dt
 	local wind = wind_now()
@@ -361,6 +421,7 @@ local function frame()
 		drift, drift_cols = {}, 0
 	end
 	step(dt, w, h)
+	brush(dt, h)
 	if drift_cols > 0 then
 		relax()
 	end
@@ -493,6 +554,14 @@ local function settings_page()
 			key = "drift",
 			text = plugin.t("settings.drift"),
 			subtext = plugin.t("settings.drift.about"),
+			icon = "customize",
+			default = true,
+		},
+		{
+			type = "switch",
+			key = "mouse",
+			text = plugin.t("settings.mouse"),
+			subtext = plugin.t("settings.mouse.about"),
 			icon = "customize",
 			default = true,
 		},

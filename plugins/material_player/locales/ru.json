@@ -32,5 +32,7 @@
     "settings.draggable.about": "Перетащите карточку в любое место окна, чтобы она не закрывала нужное. Место запоминается.",
     "settings.reset_place": "Вернуть в угол",
     "toast.reset_place": "Плеер вернулся в угол",
-    "settings.opacity": "Непрозрачность, %"
+    "settings.opacity": "Непрозрачность, %",
+    "settings.cover": "Обложка трека",
+    "settings.cover.about": "Показывает обложку, если она есть у трека, иначе — ноту."
 }

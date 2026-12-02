@@ -16,6 +16,7 @@ local shown_key -- what the card shows, to repaint only on changes
 local morph = 1 -- 0: a square play button (paused), 1: a round one (playing)
 local last_tick = tg.now()
 local dismissed -- the track the card was closed for, until another one plays
+local cover -- id of the track cover from tg.player.cover(), if there is one
 
 -- Settings.
 
@@ -201,18 +202,23 @@ local function paint(c)
 	c:rect(0, 0, w, h, colors.surface, 28)
 	c:stroke(0, 0, w, h, colors.track, 1, 28)
 
-	-- "Cover": the tonal container with a note.
+	-- The cover of the track, or the tonal container with a note while
+	-- there is none.
 	local art = compact and 52 or 64
 	local ax, ay = 12, compact and 12 or 14
 	layout.cover = { x = ax, y = ay, width = art, height = art }
-	c:rect(ax, ay, art, art, colors.container, 18)
-	c:text(ax, ay + art / 2 - 16, "♪", {
-		size = 26,
-		bold = true,
-		color = colors.primary,
-		width = art,
-		align = "center",
-	})
+	if cover then
+		c:image(cover, ax, ay, art, art, 18)
+	else
+		c:rect(ax, ay, art, art, colors.container, 18)
+		c:text(ax, ay + art / 2 - 16, "♪", {
+			size = 26,
+			bold = true,
+			color = colors.primary,
+			width = art,
+			align = "center",
+		})
+	end
 
 	local tx = ax + art + 14
 	-- The compact card keeps its buttons on the right of the text.
@@ -423,7 +429,14 @@ local function tick()
 		local delta = dt * 5
 		morph = target > morph and math.min(target, morph + delta) or math.max(target, morph - delta)
 	end
+	-- The cover comes a bit after the track starts: ask until it is there.
+	-- Off in the settings: the note stays.
+	cover = nil
+	if setting("cover", true) then
+		cover = tg.player.cover()
+	end
 	local key = table.concat({
+		tostring(cover),
 		state.title or "",
 		tostring(state.playing),
 		string.format("%.1f", state.position or 0),
@@ -580,6 +593,14 @@ local function settings_page()
 			text = plugin.t("settings.wave"),
 			subtext = plugin.t("settings.wave.about"),
 			icon = "reactions",
+			default = true,
+		},
+		{
+			type = "switch",
+			key = "cover",
+			text = plugin.t("settings.cover"),
+			subtext = plugin.t("settings.cover.about"),
+			icon = "photo",
 			default = true,
 		},
 		{
