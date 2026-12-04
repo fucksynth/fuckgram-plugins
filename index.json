@@ -2,6 +2,42 @@
   "format": 1,
   "plugins": [
     {
+      "id": "fuckgram.confetti",
+      "version": "1.0",
+      "file": "dist/fuckgram.confetti.flua",
+      "size": 8343,
+      "sha256": "4de9c4084ca20cf1595a111dd18fcd88bfb2c95a4f392322946b8ddd0ea6597b",
+      "sources": "300ea050a783937610c212d0adf0dec62bc44ed848e93241a9a201f9166f2fbd",
+      "date": 1796407679
+    },
+    {
+      "id": "fuckgram.fireflies",
+      "version": "1.0",
+      "file": "dist/fuckgram.fireflies.flua",
+      "size": 6837,
+      "sha256": "cfcf5fcc52ee7dfe14068ae145312652aea44891312684594a0b690bdd2c201b",
+      "sources": "832e1adeed9de194ea981525cd928acb896465280972c23d608e41eb919d9b43",
+      "date": 1796407679
+    },
+    {
+      "id": "fuckgram.garland",
+      "version": "1.0",
+      "file": "dist/fuckgram.garland.flua",
+      "size": 8125,
+      "sha256": "1c62c7d41aa83e83976f1f11be0fccfd732d6d0b01b4facf429b9b395351ef33",
+      "sources": "833a79397c222787382317bf004256942af5fa4c62669fdb6092587c7c492802",
+      "date": 1796407679
+    },
+    {
+      "id": "fuckgram.sparkles",
+      "version": "1.0",
+      "file": "dist/fuckgram.sparkles.flua",
+      "size": 6490,
+      "sha256": "ce84535a02fb696892ccf709e51f2dd248dba8f9a371698f02b7e10240d8ca01",
+      "sources": "dc3a3c59fa8254bebfd6394d8d0823b732aa804553e0ff9933ec397dc0926842",
+      "date": 1796407679
+    },
+    {
       "id": "fuckgram.snowfall",
       "version": "1.2",
       "file": "dist/fuckgram.snowfall.flua",

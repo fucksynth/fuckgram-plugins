@@ -11,6 +11,11 @@
       "sha256": "07701966f961005d8d0e5ac4729bf98c61690bb3e68633b2d009fd888abb2416",
       "version": "1.2"
     },
+    "fuckgram.confetti": {
+      "message_id": 41,
+      "sha256": "4de9c4084ca20cf1595a111dd18fcd88bfb2c95a4f392322946b8ddd0ea6597b",
+      "version": "1.0"
+    },
     "fuckgram.currency": {
       "message_id": 17,
       "sha256": "f1868ec24ded6b1699ff501eac2a2b8a9dd26404932b551b6d6e61fe175a4b5a",
@@ -19,6 +24,16 @@
     "fuckgram.dice": {
       "message_id": 30,
       "sha256": "21d4a00baf0237490d8c2142fe2bd8c8ab66ea614aba7e983ccbdff1d320d31f",
+      "version": "1.0"
+    },
+    "fuckgram.fireflies": {
+      "message_id": 42,
+      "sha256": "cfcf5fcc52ee7dfe14068ae145312652aea44891312684594a0b690bdd2c201b",
+      "version": "1.0"
+    },
+    "fuckgram.garland": {
+      "message_id": 43,
+      "sha256": "1c62c7d41aa83e83976f1f11be0fccfd732d6d0b01b4facf429b9b395351ef33",
       "version": "1.0"
     },
     "fuckgram.layout": {
@@ -60,6 +75,11 @@
       "message_id": 36,
       "sha256": "aed4a3d28beb6279f88c3a1d27db6a23ababab6b485b31bccdb19beecd9bee75",
       "version": "1.2"
+    },
+    "fuckgram.sparkles": {
+      "message_id": 44,
+      "sha256": "ce84535a02fb696892ccf709e51f2dd248dba8f9a371698f02b7e10240d8ca01",
+      "version": "1.0"
     },
     "fuckgram.text_tools": {
       "message_id": 37,
