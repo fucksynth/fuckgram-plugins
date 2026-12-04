@@ -16,6 +16,10 @@ The client uses this repository as a verified source for its plugin catalog
 | Pomodoro | a round focus timer over the window |
 | Text Tools | `/up`, `/mock`, `/flip`, `/spoiler` and neat typography |
 | Dice | `/roll 2d6+3`, `/coin`, `/pick`, `/8ball` |
+| Garland | a string of lights along the top of the window |
+| Fireflies | glowing fireflies wander over the window |
+| Sparkles | little stars trail behind the mouse |
+| Confetti | a burst of confetti, also when someone congratulates you |
 | Link Cleaner | strips trackers (`utm_*`, `fbclid`, `si`…) from links you send |
 | Calculator | `2+2*2=` is sent as `2+2*2 = 6` |
 | Exchange Rates | `/cur 100 usd rub` sends the amount at today's rate |
@@ -83,6 +87,10 @@ its post has to be deleted by hand. The workflow log says which one.
 | Помодоро | круглый таймер фокуса поверх окна |
 | Работа с текстом | `/up`, `/mock`, `/flip`, `/spoiler` и аккуратная типографика |
 | Кубики | `/кубик 2d6+3`, `/монетка`, `/выбери`, `/шар` |
+| Гирлянда | огоньки вдоль верха окна |
+| Светлячки | светящиеся светлячки бродят по окну |
+| Искры | за мышкой тянется шлейф звёздочек |
+| Конфетти | залп конфетти, в том числе когда вас поздравляют |
 | Чистые ссылки | убирает метки (`utm_*`, `fbclid`, `si`…) из отправляемых ссылок |
 | Калькулятор | `2+2*2=` уходит как `2+2*2 = 6` |
 | Курсы валют | `/cur 100 usd rub` отправляет сумму по сегодняшнему курсу |

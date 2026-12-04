@@ -1,0 +1,17 @@
+{
+    "menu": "Искры",
+    "settings.enabled": "Искры за мышкой",
+    "settings.enabled.about": "Ведите мышку по окну, и за ней потянутся звёздочки.",
+    "settings.look": "Вид",
+    "settings.style": "Цвета",
+    "style.rainbow": "Радуга",
+    "style.gold": "Золото",
+    "style.ice": "Лёд",
+    "style.theme": "Цвет темы",
+    "settings.size": "Звёздочки",
+    "size.small": "Маленькие",
+    "size.medium": "Средние",
+    "size.large": "Большие",
+    "settings.amount": "Количество, %",
+    "settings.about": "Щелчки проходят сквозь звёздочки. Пока мышка стоит или окно в фоне, ничего не рисуется."
+}

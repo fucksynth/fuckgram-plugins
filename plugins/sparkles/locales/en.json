@@ -1,0 +1,17 @@
+{
+    "menu": "Sparkles",
+    "settings.enabled": "Sparkles behind the mouse",
+    "settings.enabled.about": "Move the mouse over the window and stars follow it.",
+    "settings.look": "Look",
+    "settings.style": "Colors",
+    "style.rainbow": "Rainbow",
+    "style.gold": "Gold",
+    "style.ice": "Ice",
+    "style.theme": "Theme color",
+    "settings.size": "Stars",
+    "size.small": "Small",
+    "size.medium": "Medium",
+    "size.large": "Large",
+    "settings.amount": "Amount, %",
+    "settings.about": "Clicks go through the stars. Nothing is drawn while the mouse stands still or the window is in the background."
+}

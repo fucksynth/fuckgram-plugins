@@ -1,0 +1,27 @@
+{
+    "id": "fuckgram.fireflies",
+    "name": "Fireflies",
+    "version": "1.0",
+    "author": "fuckgram",
+    "description": "Soft glowing fireflies wander over the window and slowly breathe light. Summer night, gold, ice or pink; amount, speed and glow are in the plugin settings, and they can follow the mouse. By default they fly only with a dark theme. Clicks go through them.",
+    "localized": {
+        "ru": {
+            "name": "Светлячки",
+            "description": "Мягкие светлячки бродят по окну и медленно мерцают. Летняя ночь, золото, лёд или розовые; количество, скорость и свечение — в настройках плагина, а ещё они умеют лететь за мышкой. По умолчанию летают только в тёмной теме. Не мешают щёлкать."
+        }
+    },
+    "api": {
+        "min": 1,
+        "max": 1
+    },
+    "entry": "init.lua",
+    "icon": "resources/icon.png",
+    "categories": [
+        "appearance",
+        "fun"
+    ],
+    "permissions": [
+        "ui",
+        "storage"
+    ]
+}

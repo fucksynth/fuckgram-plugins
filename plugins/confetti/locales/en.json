@@ -1,0 +1,13 @@
+{
+    "menu": "Confetti!",
+    "settings.now": "Confetti now",
+    "settings.when": "When",
+    "settings.auto": "When someone congratulates you",
+    "settings.auto.about": "A new message with 🎉, 🥳, \"happy birthday\", \"congrats\" and the like in the chat you have open. Not more often than every 8 seconds.",
+    "settings.look": "Look",
+    "settings.style": "Burst",
+    "style.cannons": "Cannons from the corners",
+    "style.rain": "Rain from the top",
+    "settings.amount": "Amount, %",
+    "settings.about": "Confetti flies for a few seconds and does not get in the way of clicks. The plugin reads new messages only in the open chat and only to look for congratulations."
+}

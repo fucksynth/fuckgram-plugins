@@ -1,0 +1,27 @@
+{
+    "id": "fuckgram.sparkles",
+    "name": "Sparkles",
+    "version": "1.0",
+    "author": "fuckgram",
+    "description": "Little stars trail behind the mouse and fade away: rainbow, gold, ice or the theme color. Size and amount are in the plugin settings. Clicks go through them.",
+    "localized": {
+        "ru": {
+            "name": "Искры",
+            "description": "За мышкой тянется шлейф из маленьких звёздочек, которые тают в воздухе: радуга, золото, лёд или цвет темы. Размер и количество — в настройках плагина. Не мешают щёлкать."
+        }
+    },
+    "api": {
+        "min": 1,
+        "max": 1
+    },
+    "entry": "init.lua",
+    "icon": "resources/icon.png",
+    "categories": [
+        "appearance",
+        "fun"
+    ],
+    "permissions": [
+        "ui",
+        "storage"
+    ]
+}

@@ -1,0 +1,27 @@
+{
+    "id": "fuckgram.garland",
+    "name": "Garland",
+    "version": "1.0",
+    "author": "fuckgram",
+    "description": "A string of lights along the top of the window: running lights, twinkling or steady, in multicolor, warm, cold or candy-cane colors. By default it shines in December and January; brightness and bulb size are in the plugin settings. Clicks go through it.",
+    "localized": {
+        "ru": {
+            "name": "Гирлянда",
+            "description": "Гирлянда из огоньков вдоль верха окна: бегущие огни, мерцание или ровный свет, разноцветная, тёплая, холодная или «леденец». По умолчанию горит в декабре и январе; яркость и размер лампочек — в настройках плагина. Не мешает щёлкать."
+        }
+    },
+    "api": {
+        "min": 1,
+        "max": 1
+    },
+    "entry": "init.lua",
+    "icon": "resources/icon.png",
+    "categories": [
+        "appearance",
+        "fun"
+    ],
+    "permissions": [
+        "ui",
+        "storage"
+    ]
+}
